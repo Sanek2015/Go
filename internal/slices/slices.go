@@ -2,8 +2,6 @@ package slices
 
 import (
 	"slices"
-
-	"github.com/samber/lo"
 )
 
 // Массивы
@@ -62,13 +60,6 @@ func GetWorkHours(schedule []int) []int {
 	} else {
 		return schedule[:5]
 	}
-}
-
-// Множественные операции над срезами(библиотека с гитхаба)
-func CompareProductLists(oldList, newList []string) (added, removed []string) {
-	added, removed = lo.Difference(newList, oldList)
-	return added, removed
-
 }
 
 // Копирование срезов
